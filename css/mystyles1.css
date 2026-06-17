@@ -1,0 +1,79 @@
+/* Garrin Lord
+IS 201: Section 1
+June 16, 2026 */
+
+/* AI helped me with overriding the orange color in bootstrap. */
+/* ==========================================
+   1. FIXED: ABOUT SECTION BACKGROUND OVERRIDE
+   ========================================== */
+#about, 
+section#about.page-section.bg-primary {
+    background-color: rgb(67, 67, 180) !important;
+}
+
+/* ==========================================
+   2. FIXED: SCROLLING NAVBAR LINKS & BRAND
+   ========================================== */
+/* Changes the orange text to blue when you scroll down */
+#mainNav.navbar-shrink .navbar-brand:hover,
+#mainNav.navbar-shrink .navbar-brand:focus,
+#mainNav.navbar-shrink .navbar-nav .nav-link {
+    color: rgb(67, 67, 180) !important;
+}
+
+/* Changes the text to blue when hovering over links while scrolled */
+#mainNav.navbar-shrink .navbar-nav .nav-link:hover,
+#mainNav.navbar-shrink .navbar-nav .nav-link.active {
+    color: rgb(50, 50, 150) !important; /* Slightly darker blue for active/hover */
+}
+
+/* ==========================================
+   3. THEME ACCENTS (BUTTONS, ICONS, DIVIDERS)
+   ========================================== */
+/* Primary Buttons (e.g., "Get Started") */
+.btn-primary {
+    background-color: rgb(67, 67, 180) !important;
+    border-color: rgb(67, 67, 180) !important;
+}
+.btn-primary:hover, 
+.btn-primary:focus, 
+.btn-primary:active {
+    background-color: rgb(50, 50, 150) !important;
+    border-color: rgb(50, 50, 150) !important;
+}
+
+/* Icons (At Your Service Section) */
+.page-section .text-primary,
+.text-primary {
+    color: rgb(67, 67, 180) !important;
+}
+
+/* Horizontal Divider Lines */
+hr.divider {
+    border-color: rgb(67, 67, 180) !important;
+    background-color: rgb(67, 67, 180) !important;
+    opacity: 1 !important;
+}
+
+/* Portfolio Grid Hover Overlays */
+.portfolio-box .portfolio-box-caption {
+    background: rgba(67, 67, 180, 0.9) !important;
+}
+
+header.masthead {
+    background: linear-gradient(to bottom, rgba(85, 81, 78, 0.8) 0%, rgba(85, 81, 78, 0.8) 100%), 
+                url("https://img.magnific.com/free-photo/gray-painted-background_53876-94041.jpg?semt=ais_hybrid&w=740&q=80") !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
+
+header.masthead h1 {
+    border: 5px solid white;
+    padding: 16px 16px;
+}
+
+#portfolio, 
+.portfolio-grid {
+    display: none !important;
+}
